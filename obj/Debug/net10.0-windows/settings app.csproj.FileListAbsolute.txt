@@ -1,0 +1,54 @@
+U:\c#\settings app\bin\Debug\net10.0-windows\settings app.exe
+U:\c#\settings app\bin\Debug\net10.0-windows\settings app.deps.json
+U:\c#\settings app\bin\Debug\net10.0-windows\settings app.runtimeconfig.json
+U:\c#\settings app\bin\Debug\net10.0-windows\settings app.dll
+U:\c#\settings app\bin\Debug\net10.0-windows\settings app.pdb
+U:\c#\settings app\obj\Debug\net10.0-windows\settings_app.Form1.resources
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.csproj.GenerateResource.cache
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.GeneratedMSBuildEditorConfig.editorconfig
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.AssemblyInfoInputs.cache
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.AssemblyInfo.cs
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.csproj.CoreCompileInputs.cache
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.sourcelink.json
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.dll
+U:\c#\settings app\obj\Debug\net10.0-windows\refint\settings app.dll
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.pdb
+U:\c#\settings app\obj\Debug\net10.0-windows\settings app.genruntimeconfig.cache
+U:\c#\settings app\obj\Debug\net10.0-windows\ref\settings app.dll
+U:\c#\settings app\obj\Debug\net10.0-windows\settings_app.Properties.Resources.resources
+U:\c#\settings cat\bin\Debug\net10.0-windows\settings app.exe
+U:\c#\settings cat\bin\Debug\net10.0-windows\settings app.deps.json
+U:\c#\settings cat\bin\Debug\net10.0-windows\settings app.runtimeconfig.json
+U:\c#\settings cat\bin\Debug\net10.0-windows\settings app.dll
+U:\c#\settings cat\bin\Debug\net10.0-windows\settings app.pdb
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings_app.Form1.resources
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings_app.Properties.Resources.resources
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.csproj.GenerateResource.cache
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.GeneratedMSBuildEditorConfig.editorconfig
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.AssemblyInfoInputs.cache
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.AssemblyInfo.cs
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.csproj.CoreCompileInputs.cache
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.sourcelink.json
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.dll
+U:\c#\settings cat\obj\Debug\net10.0-windows\refint\settings app.dll
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.pdb
+U:\c#\settings cat\obj\Debug\net10.0-windows\settings app.genruntimeconfig.cache
+U:\c#\settings cat\obj\Debug\net10.0-windows\ref\settings app.dll
+U:\its\c#\settings cat\bin\Debug\net10.0-windows\settings app.exe
+U:\its\c#\settings cat\bin\Debug\net10.0-windows\settings app.deps.json
+U:\its\c#\settings cat\bin\Debug\net10.0-windows\settings app.runtimeconfig.json
+U:\its\c#\settings cat\bin\Debug\net10.0-windows\settings app.dll
+U:\its\c#\settings cat\bin\Debug\net10.0-windows\settings app.pdb
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings_app.Form1.resources
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings_app.Properties.Resources.resources
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.csproj.GenerateResource.cache
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.GeneratedMSBuildEditorConfig.editorconfig
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.AssemblyInfoInputs.cache
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.AssemblyInfo.cs
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.csproj.CoreCompileInputs.cache
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.sourcelink.json
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.dll
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\refint\settings app.dll
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.pdb
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\settings app.genruntimeconfig.cache
+U:\its\c#\settings cat\obj\Debug\net10.0-windows\ref\settings app.dll

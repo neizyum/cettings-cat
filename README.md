@@ -1,2 +1,1 @@
-# cettings-cat
-meh
+# settings cat
